@@ -55,7 +55,7 @@ const getWeather = async (location: string) => {
 
   const response = await fetch(weatherUrl);
   const data = (await response.json()) as WeatherResponse;
-
+  console.log('cover me')
   return {
     temperature: data.current.temperature_2m,
     feelsLike: data.current.apparent_temperature,

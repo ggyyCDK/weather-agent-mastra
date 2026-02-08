@@ -5,7 +5,11 @@ import { z } from 'zod';
 const agent = new Agent({
   id: 'weather-agent',
   name: 'Weather Agent',
-  model: process.env.MODEL || 'openai/gpt-4o',
+  model: {
+    id: 'anthropic/claude-sonnet-4-5-20250929',
+    apiKey: 'sk-sUaXRAuNp2A0vAs9DkR2NQmM0dsj2AULODdRvXq6GTYOleTE',
+    url: 'https://turingai.plus/v1',
+  },
   instructions: `
         You are a local activities and travel expert who excels at weather-based planning. Analyze the weather data and provide practical activity recommendations.
 

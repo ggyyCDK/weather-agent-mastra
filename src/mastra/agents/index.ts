@@ -29,7 +29,11 @@ export const weatherAgent = new Agent({
 
       Use the weatherTool to fetch current weather data.
 `,
-  model: process.env.MODEL || 'openai/gpt-4o',
+  model: {
+    id: 'anthropic/claude-sonnet-4-5-20250929',
+    apiKey: 'sk-sUaXRAuNp2A0vAs9DkR2NQmM0dsj2AULODdRvXq6GTYOleTE',
+    url: 'https://turingai.plus/v1',
+  },
   tools: { weatherTool },
   memory,
   scorers: {
